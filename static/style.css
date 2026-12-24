@@ -1,0 +1,50 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eeeeee;
+    color: #222;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.instruction {
+    text-align: center;
+}
+
+#map {
+    width: 90%;
+    height: 500px;
+    margin: 20px auto;
+    border: 2px solid #333;
+    border-radius: 8px;
+}
+
+.info {
+    width: 90%;
+    margin: 15px auto;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
